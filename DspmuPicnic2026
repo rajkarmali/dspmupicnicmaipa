@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎉 DSPMU COLLEGE PICNIC 2026 🎉 - Online Registration</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+      background: linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 45%, #fffbeb 100%);
+      min-height: 100vh;
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(10px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-pop {
+      animation: popIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .ticket-perforation {
+      background-image: radial-gradient(circle at 0 50%, transparent 10px, #ffffff 11px),
+                        radial-gradient(circle at 100% 50%, transparent 10px, #ffffff 11px);
+      background-size: 50% 100%;
+      background-position: left, right;
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-emerald-200 selection:text-emerald-950">
+
+  <!-- Non-Blocking Toast Container -->
+  <div id="toast-container" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 w-[92%] max-w-md pointer-events-none"></div>
+
+  <!-- Top Live Shareable Link Bar -->
+  <div class="bg-slate-900 text-white border-b border-emerald-500/30 sticky top-0 z-40 shadow-md">
+    <div class="max-w-3xl mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+        <span class="text-xs sm:text-sm font-bold tracking-tight truncate text-emerald-100">
+          🔗 Live Registration Link Ready
+        </span>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" onclick="copyRegistrationLink()"
+          class="px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-extrabold transition active:scale-95 flex items-center gap-1.5 shadow-sm">
+          <span>📋 Copy Link</span>
+        </button>
+        <button type="button" onclick="shareRegistrationLinkWhatsApp()"
+          class="px-3 py-1.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 text-xs font-extrabold transition active:scale-95 flex items-center gap-1.5 shadow-sm">
+          <span>📲 WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Wrapper -->
+  <main class="max-w-2xl mx-auto px-3 sm:px-5 py-5 sm:py-8 space-y-6">
+
+    <!-- Event Banner Card -->
+    <header class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-800 via-teal-800 to-emerald-950 text-white shadow-xl border border-emerald-600/40">
+      <!-- Decorative Ambient Glows -->
+      <div class="absolute -top-16 -right-16 w-52 h-52 rounded-full bg-amber-400/20 blur-2xl pointer-events-none"></div>
+      <div class="absolute -bottom-20 -left-16 w-56 h-56 rounded-full bg-teal-400/20 blur-2xl pointer-events-none"></div>
+
+      <div class="relative p-5 sm:p-8 text-center space-y-4">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-extrabold uppercase tracking-wider">
+          <span>Dr. Shyama Prasad Mukherjee University, Ranchi</span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-black tracking-tight text-white drop-shadow-sm leading-tight">
+          🎉 DSPMU COLLEGE PICNIC 2026 🎉
+        </h1>
+
+        <p class="text-sm sm:text-base text-emerald-100/95 font-medium max-w-xl mx-auto leading-relaxed">
+          सभी छात्र-छात्राओं को सूचित किया जाता है कि DSPMU के विद्यार्थियों के लिए एक दिवसीय पिकनिक का आयोजन किया जा रहा है।
+        </p>
+
+        <!-- Key Event Highlights Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3 pt-2 text-left">
+          <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3.5 border border-white/15">
+            <div class="text-[11px] uppercase tracking-wider text-emerald-200 font-bold">📍 Location</div>
+            <div class="text-sm sm:text-base font-extrabold text-white mt-0.5">MAIPA RIVER Picnic Spot</div>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3.5 border border-white/15">
+            <div class="text-[11px] uppercase tracking-wider text-emerald-200 font-bold">📅 Date</div>
+            <div class="text-sm sm:text-base font-extrabold text-white mt-0.5">22 December 2026</div>
+          </div>
+
+          <div class="bg-amber-400/20 backdrop-blur-md rounded-2xl p-3.5 border border-amber-300/40">
+            <div class="text-[11px] uppercase tracking-wider text-amber-200 font-bold">💰 Registration Fee</div>
+            <div class="text-sm sm:text-base font-black text-amber-300 mt-0.5">₹399 प्रति विद्यार्थी</div>
+          </div>
+        </div>
+
+        <p class="text-xs sm:text-sm font-bold text-amber-200 pt-1">
+          सभी इच्छुक विद्यार्थी अपना ऑनलाइन रजिस्ट्रेशन अवश्य करें।
+        </p>
+      </div>
+    </header>
+
+    <!-- STUDENT VIEW CONTAINER -->
+    <div id="student-view" class="space-y-6">
+
+      <!-- Important Instructions Card -->
+      <section class="bg-white/95 backdrop-blur rounded-3xl p-5 sm:p-6 shadow-md border border-amber-200/80">
+        <div class="flex items-center gap-2.5 mb-3.5">
+          <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-base font-black shrink-0">📌</span>
+          <h2 class="text-base sm:text-lg font-extrabold text-slate-900">महत्वपूर्ण निर्देश (Important Instructions)</h2>
+        </div>
+
+        <ol class="space-y-2 text-xs sm:text-sm text-slate-700 font-medium">
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <span>सभी जानकारी सही-सही भरें।</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <span>भुगतान <strong>Online UPI</strong> या <strong>Cash</strong> से किया जा सकता है।</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <span>Online भुगतान करने वाले विद्यार्थी <strong>Transaction ID / UTR Number</strong> भरें।</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <span>Cash भुगतान करने वाले विद्यार्थी आयोजक को नकद राशि दें।</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">5</span>
+            <span>रजिस्ट्रेशन के बाद भुगतान की पुष्टि आयोजक द्वारा की जाएगी।</span>
+          </li>
+        </ol>
+
+        <div class="mt-4 pt-3 border-t border-slate-100 text-center">
+          <p class="text-xs sm:text-sm font-extrabold text-emerald-800">
+            आइए, मिलकर इस पिकनिक को यादगार बनाएँ! ❤️
+          </p>
+        </div>
+      </section>
+
+      <!-- Registration Form Card -->
+      <section id="registration-form-card" class="bg-white rounded-3xl p-5 sm:p-7 shadow-xl border border-emerald-100">
+        <div class="border-b border-slate-100 pb-4 mb-5">
+          <h2 class="text-lg sm:text-xl font-black text-slate-900">📝 ऑनलाइन रजिस्ट्रेशन फॉर्म</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">अपना विवरण भरें और ₹399 शुल्क का भुगतान पूरा करें</p>
+        </div>
+
+        <form id="picnic-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+          <!-- Full Name -->
+          <div>
+            <label for="fullName" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+              पूरा नाम (Full Name) <span class="text-rose-500">*</span>
+            </label>
+            <input type="text" id="fullName" required placeholder="उदा. राहुल कुमार शर्मा"
+              class="w-full px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-semibold transition" />
+          </div>
+
+          <!-- Roll Number & WhatsApp Mobile Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="rollNumber" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                रोल नंबर / Reg. No. <span class="text-rose-500">*</span>
+              </label>
+              <input type="text" id="rollNumber" required placeholder="उदा. 24BSCA042"
+                class="w-full px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-semibold uppercase transition" />
+            </div>
+
+            <div>
+              <label for="whatsappNumber" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                WhatsApp मोबाइल नंबर <span class="text-rose-500">*</span>
+              </label>
+              <input type="tel" id="whatsappNumber" required maxlength="10" pattern="[0-9]{10}" inputmode="numeric" placeholder="10 अंकों का मोबाइल नंबर"
+                class="w-full px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-semibold transition" />
+            </div>
+          </div>
+
+          <!-- Department & Semester Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="department" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                विभाग / कोर्स (Department) <span class="text-rose-500">*</span>
+              </label>
+              <select id="department" required
+                class="w-full px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-semibold transition">
+                <option value="">-- विभाग चुनें --</option>
+                <option value="BCA / B.Sc IT">BCA / B.Sc IT</option>
+                <option value="MCA / M.Sc IT">MCA / M.Sc IT</option>
+                <option value="B.Sc (Science)">B.Sc (Science)</option>
+                <option value="B.A (Arts)">B.A (Arts)</option>
+                <option value="B.Com (Commerce)">B.Com (Commerce)</option>
+                <option value="BBA / MBA">BBA / MBA</option>
+                <option value="M.Sc / M.A / M.Com">M.Sc / M.A / M.Com</option>
+                <option value="Other Department">Other Department</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="semester" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                सेमेस्टर / वर्ष (Semester) <span class="text-rose-500">*</span>
+              </label>
+              <select id="semester" required
+                class="w-full px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-semibold transition">
+                <option value="">-- सेमेस्टर चुनें --</option>
+                <option value="Semester 1">Semester 1</option>
+                <option value="Semester 2">Semester 2</option>
+                <option value="Semester 3">Semester 3</option>
+                <option value="Semester 4">Semester 4</option>
+                <option value="Semester 5">Semester 5</option>
+                <option value="Semester 6">Semester 6</option>
+                <option value="PG Sem 1-2">PG Sem 1-2</option>
+                <option value="PG Sem 3-4">PG Sem 3-4</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Gender & Emergency Contact (Clean Optional Row) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="gender" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                Gender (लिंग)
+              </label>
+              <select id="gender"
+                class="w-full px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-semibold transition">
+                <option value="Male">Male (छात्र)</option>
+                <option value="Female">Female (छात्रा)</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="emergencyContact" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                Emergency Contact <span class="text-slate-400 font-normal">(Optional)</span>
+              </label>
+              <input type="tel" id="emergencyContact" maxlength="10" inputmode="numeric" placeholder="अभिभावक/मित्र का नंबर"
+                class="w-full px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-semibold transition" />
+            </div>
+          </div>
+
+          <!-- Payment Mode Selection -->
+          <div class="pt-2">
+            <label class="block text-xs sm:text-sm font-bold text-slate-800 mb-2">
+              भुगतान का माध्यम चुनें (Payment Mode - ₹399) <span class="text-rose-500">*</span>
+            </label>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="paymentMode" value="Online UPI" checked onchange="togglePaymentFields()" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50 peer-checked:border-emerald-600 peer-checked:bg-emerald-50/90 transition text-center">
+                  <div class="text-lg">📱</div>
+                  <div class="text-xs sm:text-sm font-extrabold text-slate-900 mt-0.5">Online UPI</div>
+                  <div class="text-[11px] font-bold text-emerald-700">GPay / PhonePe / Paytm</div>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="paymentMode" value="Cash" onchange="togglePaymentFields()" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50 peer-checked:border-amber-600 peer-checked:bg-amber-50/90 transition text-center">
+                  <div class="text-lg">💵</div>
+                  <div class="text-xs sm:text-sm font-extrabold text-slate-900 mt-0.5">Cash (नकद)</div>
+                  <div class="text-[11px] font-bold text-amber-700">आयोजक को ₹399 दें</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Conditional Section: Online UPI QR & Transaction ID -->
+          <div id="upi-section" class="p-4 sm:p-5 rounded-3xl bg-emerald-50/80 border border-emerald-200 space-y-4 animate-pop">
+            <div class="flex flex-col items-center bg-white p-4 sm:p-5 rounded-2xl border border-emerald-200 shadow-sm text-center">
+              <!-- Google Pay Header Pill -->
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-gradient-to-r from-blue-50 via-emerald-50 to-amber-50 border border-emerald-200 text-slate-800 text-xs font-extrabold rounded-full mb-3">
+                <span class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-white shadow-2xs text-[11px] font-black text-blue-600">G</span>
+                <span>Google Pay / UPI Payment • ₹399</span>
+              </div>
+
+              <!-- Prominent High-Clarity Google Pay QR Card -->
+              <div class="p-3.5 bg-white rounded-2xl border-2 border-emerald-500/40 shadow-md">
+                <img id="upi-qr-image"
+                  src="GEM_PHOTO_306EE1D1-124B-465C-BFED-B33B0E4CC0A6_L0_001_recent_photo_318054FC-0C32-4D13-B7DD-5928C6C5DE5B.jpg"
+                  onerror="this.onerror=null; this.src='https://api.qrserver.com/v1/create-qr-code/?size=280x280&margin=10&data=upi%3A%2F%2Fpay%3Fpa%3Ddspmu.picnic2026%40upi%26pn%3DDSPMU%2520Picnic%25202026%26am%3D399%26cu%3DINR';"
+                  alt="Google Pay UPI QR Code ₹399"
+                  class="w-56 h-56 sm:w-60 sm:h-60 object-contain rounded-xl mx-auto bg-white"
+                  style="image-rendering: -webkit-optimize-contrast;" />
+                <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center justify-center gap-2 text-xs font-extrabold text-slate-700">
+                  <span id="qr-payee-display">DSPMU Picnic 2026</span>
+                  <span class="text-slate-300">•</span>
+                  <span class="text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md font-black">₹399</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-slate-600 font-medium mt-3 max-w-xs leading-relaxed">
+                GPay, PhonePe या Paytm से सीधे स्कैन करें, या नीचे <strong>Download / Save QR</strong> दबाकर गैलरी से स्कैन करें।
+              </p>
+
+              <!-- Action Button: Download / Save QR -->
+              <div class="mt-3 w-full max-w-xs">
+                <button type="button" onclick="downloadQrCode()"
+                  class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition active:scale-[0.98] flex items-center justify-center gap-2">
+                  <span>⬇️ Download / Save QR (गैलरी में सेव करें)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Required Transaction ID / UTR Field -->
+            <div>
+              <label for="transactionId" class="block text-xs sm:text-sm font-extrabold text-slate-800 mb-1.5">
+                UPI Transaction ID / UTR Number (12 अंक) <span class="text-rose-600">*</span>
+              </label>
+              <input type="text" id="transactionId" placeholder="उदा. 634512894510 (12-digit UTR)"
+                class="w-full px-4 py-3 rounded-2xl border-2 border-emerald-300 bg-white focus:border-emerald-600 focus:ring-4 focus:ring-emerald-500/15 outline-none text-sm font-bold tracking-wide transition" />
+              <p class="text-[11px] text-emerald-800 font-semibold mt-1">
+                * भुगतान करने के बाद ऐप की रसीद से 12 अंकों का UTR / Transaction ID यहाँ जरूर दर्ज करें।
+              </p>
+            </div>
+          </div>
+
+          <!-- Conditional Section: Cash Payment -->
+          <div id="cash-section" class="hidden p-4 sm:p-5 rounded-3xl bg-amber-50/90 border border-amber-200 space-y-3.5 animate-pop">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🤝</span>
+              <div>
+                <h3 class="text-sm font-extrabold text-amber-950">नकद भुगतान निर्देश (Cash Payment)</h3>
+                <p class="text-xs text-amber-900 mt-0.5 leading-relaxed">
+                  कृपया <strong>₹399 नकद राशि</strong> पिकनिक आयोजक (Event Organizer) को जमा करें। आयोजक द्वारा राशि प्राप्त होने पर आपका पास Verify कर दिया जाएगा।
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <label for="organizerName" class="block text-xs sm:text-sm font-bold text-slate-800 mb-1.5">
+                आयोजक का नाम (Organizer Name) <span class="text-slate-400 font-normal">(यदि जमा कर दिया है)</span>
+              </label>
+              <input type="text" id="organizerName" placeholder="जिस आयोजक को नकद राशि दी है उनका नाम"
+                class="w-full px-4 py-3 rounded-2xl border border-amber-300 bg-white focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 outline-none text-sm font-semibold transition" />
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button type="submit" id="submit-btn"
+              class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-700 hover:to-teal-800 text-white font-black text-sm sm:text-base shadow-lg shadow-emerald-600/25 transition active:scale-[0.99] flex items-center justify-center gap-2">
+              <span>🎉 रजिस्ट्रेशन सबमिट करें (Submit Registration)</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- INSTANT DIGITAL PICNIC PASS / CONFIRMATION RECEIPT (Shown After Submission) -->
+      <section id="receipt-card" class="hidden animate-pop space-y-4">
+        <div class="bg-white rounded-3xl shadow-2xl border-2 border-emerald-500 overflow-hidden">
+          <!-- Pass Header -->
+          <div class="bg-gradient-to-r from-emerald-700 via-teal-700 to-emerald-800 p-5 text-white text-center relative">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-extrabold mb-2">
+              <span>✅ REGISTRATION SUBMITTED</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-black tracking-tight">🎉 DSPMU COLLEGE PICNIC 2026</h2>
+            <p class="text-xs text-emerald-100 font-semibold mt-0.5">OFFICIAL DIGITAL ENTRY PASS</p>
+          </div>
+
+          <!-- Pass ID Strip -->
+          <div class="bg-amber-50 border-y border-amber-200 px-5 py-3 flex items-center justify-between">
+            <span class="text-xs font-bold text-amber-900 uppercase">Pass ID:</span>
+            <span id="pass-id-display" class="text-base sm:text-lg font-black text-emerald-900 tracking-wider font-mono">DSPMU-2026-0000</span>
+          </div>
+
+          <!-- Student & Event Details -->
+          <div class="p-5 sm:p-6 space-y-3 text-xs sm:text-sm">
+            <div class="flex justify-between py-1.5 border-b border-slate-100">
+              <span class="text-slate-500 font-semibold">विद्यार्थी का नाम:</span>
+              <span id="pass-name" class="font-extrabold text-slate-900 text-right">-</span>
+            </div>
+            <div class="flex justify-between py-1.5 border-b border-slate-100">
+              <span class="text-slate-500 font-semibold">रोल नंबर:</span>
+              <span id="pass-roll" class="font-extrabold text-slate-900">-</span>
+            </div>
+            <div class="flex justify-between py-1.5 border-b border-slate-100">
+              <span class="text-slate-500 font-semibold">विभाग व सेमेस्टर:</span>
+              <span id="pass-dept" class="font-extrabold text-slate-900 text-right">-</span>
+            </div>
+            <div class="flex justify-between py-1.5 border-b border-slate-100">
+              <span class="text-slate-500 font-semibold">WhatsApp नंबर:</span>
+              <span id="pass-phone" class="font-extrabold text-slate-900">-</span>
+            </div>
+            <div class="flex justify-between py-1.5 border-b border-slate-100">
+              <span class="text-slate-500 font-semibold">स्थान व तिथि:</span>
+              <span class="font-extrabold text-emerald-800 text-right">MAIPA RIVER • 22 Dec 2026</span>
+            </div>
+            <div class="flex justify-between py-1.5 border-b border-slate-100">
+              <span class="text-slate-500 font-semibold">भुगतान माध्यम (₹399):</span>
+              <span id="pass-payment-mode" class="font-extrabold text-slate-900">-</span>
+            </div>
+            <div class="flex justify-between py-1.5 border-b border-slate-100">
+              <span class="text-slate-500 font-semibold">UTR / विवरण:</span>
+              <span id="pass-txn" class="font-bold text-slate-700 font-mono text-right">-</span>
+            </div>
+            <div class="flex justify-between items-center pt-1">
+              <span class="text-slate-500 font-semibold">भुगतान स्थिति:</span>
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold">
+                ⏳ Pending Verification
+              </span>
+            </div>
+          </div>
+
+          <!-- Pass Action Buttons -->
+          <div class="bg-slate-50 p-4 sm:p-5 border-t border-slate-100 space-y-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <button type="button" onclick="downloadDigitalPassImage()"
+                class="py-3 px-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-extrabold transition active:scale-95 flex items-center justify-center gap-2 shadow-sm">
+                <span>🖼️ Download Pass Image</span>
+              </button>
+              <button type="button" onclick="sharePassOnWhatsApp()"
+                class="py-3 px-4 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 text-xs sm:text-sm font-extrabold transition active:scale-95 flex items-center justify-center gap-2 shadow-sm">
+                <span>📲 Share on WhatsApp</span>
+              </button>
+            </div>
+            <button type="button" onclick="resetForNewRegistration()"
+              class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-bold transition">
+              + नया रजिस्ट्रेशन करें (Register Another Student)
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ORGANIZER DASHBOARD (ADMIN PANEL) -->
+    <section id="admin-view" class="hidden space-y-5 animate-pop">
+      <!-- Admin Header & Share Link Box -->
+      <div class="bg-slate-900 text-white rounded-3xl p-5 sm:p-6 shadow-xl border border-slate-700 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-400">Organizer Control Center</span>
+            <h2 class="text-lg sm:text-xl font-black">📊 DSPMU Picnic 2026 Dashboard</h2>
+          </div>
+          <button type="button" onclick="closeAdminDashboard()"
+            class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition">
+            ← फॉर्म पर वापस जाएँ
+          </button>
+        </div>
+
+        <!-- Share Link Inside Dashboard -->
+        <div class="p-3.5 rounded-2xl bg-slate-800/90 border border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-400 uppercase">Students Registration Share Link</div>
+            <div id="admin-share-url" class="text-xs text-emerald-300 font-mono truncate mt-0.5"></div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="copyRegistrationLink()"
+              class="px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-extrabold transition">
+              📋 Copy Link
+            </button>
+            <button type="button" onclick="shareRegistrationLinkWhatsApp()"
+              class="px-3 py-2 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 text-xs font-extrabold transition">
+              📲 WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <!-- Summary Metrics Cards -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+          <div class="bg-slate-800/80 rounded-2xl p-3.5 border border-slate-700">
+            <div class="text-[11px] font-bold text-slate-400">कुल रजिस्ट्रेशन</div>
+            <div id="stat-total" class="text-xl sm:text-2xl font-black text-white mt-0.5">0</div>
+          </div>
+          <div class="bg-emerald-950/80 rounded-2xl p-3.5 border border-emerald-700/50">
+            <div class="text-[11px] font-bold text-emerald-300">Verified ✅</div>
+            <div id="stat-verified" class="text-xl sm:text-2xl font-black text-emerald-400 mt-0.5">0</div>
+          </div>
+          <div class="bg-amber-950/70 rounded-2xl p-3.5 border border-amber-700/50">
+            <div class="text-[11px] font-bold text-amber-300">Pending ⏳</div>
+            <div id="stat-pending" class="text-xl sm:text-2xl font-black text-amber-400 mt-0.5">0</div>
+          </div>
+          <div class="bg-teal-950/80 rounded-2xl p-3.5 border border-teal-700/50">
+            <div class="text-[11px] font-bold text-teal-300">Verified कलेक्शन</div>
+            <div id="stat-collected" class="text-xl sm:text-2xl font-black text-teal-300 mt-0.5">₹0</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QR Code Settings Accordion -->
+      <div class="bg-white rounded-3xl p-5 shadow-md border border-slate-200 space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm sm:text-base font-extrabold text-slate-900">⚙️ Payment QR Code Settings</h3>
+          <span id="qr-status-badge" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Default GPay QR Active</span>
+        </div>
+        <p class="text-xs text-slate-600">
+          अभी आपका अपलोड किया हुआ <strong>Google Pay QR Code</strong> सक्रिय है। आप चाहें तो नया QR फोटो अपलोड कर सकते हैं या Default QR पर रीसेट कर सकते हैं।
+        </p>
+        <div class="flex flex-wrap items-center gap-2.5 pt-1">
+          <label class="cursor-pointer px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 text-xs font-extrabold transition">
+            <span>📤 नया QR फोटो अपलोड करें</span>
+            <input type="file" id="admin-qr-upload" accept="image/*" onchange="handleAdminQrUpload(event)" class="hidden" />
+          </label>
+          <button type="button" onclick="resetToDefaultGpayQr()"
+            class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-extrabold transition">
+            ↺ Default Google Pay QR रीसेट करें
+          </button>
+        </div>
+      </div>
+
+      <!-- Search, Filters & Export CSV -->
+      <div class="bg-white rounded-3xl p-5 shadow-md border border-slate-200 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-black text-slate-900">📋 सभी विद्यार्थियों की सूची</h3>
+          <button type="button" onclick="exportRegistrationsCSV()"
+            class="px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-extrabold transition flex items-center gap-1.5 shadow-sm">
+            <span>📥 Export to Excel (CSV)</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <input type="text" id="admin-search" oninput="renderAdminList()" placeholder="🔍 नाम, रोल नंबर या UTR खोजें..."
+            class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-semibold outline-none focus:border-emerald-500" />
+
+          <select id="admin-filter-mode" onchange="renderAdminList()"
+            class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-semibold outline-none focus:border-emerald-500">
+            <option value="ALL">सभी Payment Modes</option>
+            <option value="Online UPI">Online UPI</option>
+            <option value="Cash">Cash (नकद)</option>
+          </select>
+
+          <select id="admin-filter-status" onchange="renderAdminList()"
+            class="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm font-semibold outline-none focus:border-emerald-500">
+            <option value="ALL">सभी Status</option>
+            <option value="Verified">Verified ✅</option>
+            <option value="Pending">Pending Verification ⏳</option>
+          </select>
+        </div>
+
+        <!-- Registrations List Container -->
+        <div id="admin-registrations-list" class="space-y-3">
+          <div class="text-center py-8 text-xs text-slate-400 font-semibold">डेटा लोड हो रहा है...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer with Organizer Dashboard Trigger -->
+    <footer class="pt-4 pb-8 text-center space-y-3">
+      <p class="text-xs text-slate-500 font-semibold">
+        🎉 DSPMU COLLEGE PICNIC 2026 • MAIPA RIVER Picnic Spot • 22 December 2026
+      </p>
+      <div>
+        <button type="button" onclick="openPinModal()"
+          class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-extrabold shadow-2xs transition">
+          <span>🔐 Organizer Dashboard</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Custom PIN Modal for Organizer Dashboard (No prompt/alert) -->
+  <div id="pin-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-100 space-y-4 animate-pop">
+      <div class="text-center space-y-1">
+        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl mx-auto font-black">🔐</div>
+        <h3 class="text-lg font-black text-slate-900">Organizer Login</h3>
+        <p class="text-xs text-slate-500">डैशबोर्ड खोलने के लिए 4-अंकों का Admin PIN दर्ज करें</p>
+      </div>
+
+      <form onsubmit="verifyAdminPin(event)" class="space-y-3">
+        <input type="password" id="admin-pin-input" maxlength="6" inputmode="numeric" required placeholder="PIN दर्ज करें (2026)"
+          class="w-full px-4 py-3 rounded-2xl border-2 border-slate-200 focus:border-emerald-600 text-center text-lg font-black tracking-widest outline-none" />
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" onclick="closePinModal()"
+            class="py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-extrabold transition">
+            रद्द करें
+          </button>
+          <button type="submit"
+            class="py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition">
+            डैशबोर्ड खोलें
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom Delete Confirmation Modal (No confirm()) -->
+  <div id="delete-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-100 space-y-4 animate-pop text-center">
+      <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center text-xl mx-auto">🗑️</div>
+      <div class="space-y-1">
+        <h3 class="text-base font-black text-slate-900">रजिस्ट्रेशन हटाएँ?</h3>
+        <p id="delete-modal-text" class="text-xs text-slate-600">क्या आप वाकई इस विद्यार्थी का रिकॉर्ड हटाना चाहते हैं?</p>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" onclick="closeDeleteModal()"
+          class="py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-extrabold transition">
+          नहीं, रखें
+        </button>
+        <button type="button" id="confirm-delete-btn"
+          class="py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold transition">
+          हाँ, हटाएँ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDK & Application Logic -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      collection,
+      doc,
+      addDoc,
+      setDoc,
+      updateDoc,
+      deleteDoc,
+      onSnapshot,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // Constants & Default Uploaded Google Pay QR Code
+    const DEFAULT_GPAY_QR = "GEM_PHOTO_306EE1D1-124B-465C-BFED-B33B0E4CC0A6_L0_001_recent_photo_318054FC-0C32-4D13-B7DD-5928C6C5DE5B.jpg";
+    const ADMIN_PIN = "2026";
+
+    // Application State
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    let appId = typeof __app_id !== "undefined" ? __app_id : "dspmu-picnic-2026";
+    let allRegistrations = [];
+    let latestSubmittedPass = null;
+    let activeQrImageSrc = DEFAULT_GPAY_QR;
+    let pendingDeleteId = null;
+
+    // Initialize Firebase (Mandatory Rule 3: Auth before any Firestore query)
+    async function initFirebase() {
+      try {
+        if (typeof __firebase_config === "undefined") {
+          console.warn("Firebase config not found; running in local fallback mode.");
+          return;
+        }
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          const cred = await signInWithCustomToken(auth, __initial_auth_token);
+          currentUser = cred.user;
+        } else {
+          const cred = await signInAnonymously(auth);
+          currentUser = cred.user;
+        }
+
+        subscribeToRegistrations();
+        subscribeToQrSettings();
+      } catch (err) {
+        console.error("Firebase initialization error:", err);
+      }
+    }
+
+    // Subscribe to Public Registrations Collection (Mandatory Rule 1 & Rule 2)
+    function subscribeToRegistrations() {
+      if (!db || !currentUser) return;
+      const colRef = collection(db, "artifacts", appId, "public", "data", "picnic_registrations");
+      onSnapshot(
+        colRef,
+        (snapshot) => {
+          const items = [];
+          snapshot.forEach((docSnap) => {
+            items.push({ id: docSnap.id, ...docSnap.data() });
+          });
+          // Sort newest first in JS memory
+          items.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+          allRegistrations = items;
+          updateAdminStats();
+          if (!document.getElementById("admin-view").classList.contains("hidden")) {
+            renderAdminList();
+          }
+        },
+        (error) => {
+          console.error("Error listening to registrations:", error);
+        }
+      );
+    }
+
+    // Subscribe to Public QR Code Config
+    function subscribeToQrSettings() {
+      if (!db || !currentUser) return;
+      const docRef = doc(db, "artifacts", appId, "public", "data", "picnic_settings", "qr_config");
+      onSnapshot(
+        docRef,
+        (docSnap) => {
+          if (docSnap.exists()) {
+            const data = docSnap.data();
+            activeQrImageSrc = data.qrImageSrc || DEFAULT_GPAY_QR;
+          } else {
+            activeQrImageSrc = DEFAULT_GPAY_QR;
+          }
+          applyQrToUI();
+        },
+        (error) => {
+          console.error("Error listening to QR settings:", error);
+        }
+      );
+    }
+
+    function applyQrToUI() {
+      const qrImg = document.getElementById("upi-qr-image");
+      const badge = document.getElementById("qr-status-badge");
+      if (qrImg) qrImg.src = activeQrImageSrc;
+      if (badge) {
+        if (activeQrImageSrc === DEFAULT_GPAY_QR) {
+          badge.textContent = "Default GPay QR Active";
+          badge.className = "text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800";
+        } else {
+          badge.textContent = "Custom Uploaded QR Active";
+          badge.className = "text-[11px] font-bold px-2.5 py-1 rounded-full bg-blue-100 text-blue-800";
+        }
+      }
+    }
+
+    // Toast Notification Helper
+    window.showToast = function (message, type = "info") {
+      const container = document.getElementById("toast-container");
+      const toast = document.createElement("div");
+      const styles = {
+        success: "bg-emerald-900 text-white border-emerald-600",
+        error: "bg-rose-900 text-white border-rose-600",
+        info: "bg-slate-900 text-white border-slate-700"
+      };
+      toast.className = `${styles[type] || styles.info} px-4 py-3 rounded-2xl shadow-xl border text-xs sm:text-sm font-bold text-center animate-pop`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = "0";
+        toast.style.transition = "opacity 0.25s ease";
+        setTimeout(() => toast.remove(), 250);
+      }, 3000);
+    };
+
+    // Copy Registration Link (Uses document.execCommand('copy') for iframe compatibility)
+    window.copyRegistrationLink = function () {
+      const url = window.location.href;
+      try {
+        const tempInput = document.createElement("textarea");
+        tempInput.value = url;
+        tempInput.style.position = "fixed";
+        tempInput.style.opacity = "0";
+        document.body.appendChild(tempInput);
+        tempInput.focus();
+        tempInput.select();
+        const copied = document.execCommand("copy");
+        document.body.removeChild(tempInput);
+        if (copied) {
+          showToast("Link Copied! अब इसे WhatsApp ग्रुप में शेयर करें 🔗✅", "success");
+        } else {
+          showToast("लिंक कॉपी नहीं हो सका, कृपया URL बार से कॉपी करें।", "error");
+        }
+      } catch (e) {
+        showToast("लिंक कॉपी करने में त्रुटि हुई।", "error");
+      }
+    };
+
+    // Share Registration Link on WhatsApp
+    window.shareRegistrationLinkWhatsApp = function () {
+      const url = window.location.href;
+      const inviteMessage =
+        `🎉 *DSPMU COLLEGE PICNIC 2026* 🎉\n\n` +
+        `सभी छात्र-छात्राओं को सूचित किया जाता है कि DSPMU के विद्यार्थियों के लिए एक दिवसीय पिकनिक का आयोजन किया जा रहा है।\n\n` +
+        `📍 *Location:* MAIPA RIVER Picnic Spot\n` +
+        `📅 *Date:* 22 December 2026\n` +
+        `💰 *Registration Fee:* ₹399 प्रति विद्यार्थी\n\n` +
+        `👇 *यहाँ से ऑनलाइन रजिस्ट्रेशन करें:*\n${url}\n\n` +
+        `आइए, मिलकर इस पिकनिक को यादगार बनाएँ! ❤️`;
+      const waUrl = `https://wa.me/?text=${encodeURIComponent(inviteMessage)}`;
+      window.open(waUrl, "_blank");
+    };
+
+    // Toggle Payment Mode Fields
+    window.togglePaymentFields = function () {
+      const selected = document.querySelector('input[name="paymentMode"]:checked')?.value || "Online UPI";
+      const upiSection = document.getElementById("upi-section");
+      const cashSection = document.getElementById("cash-section");
+      if (selected === "Online UPI") {
+        upiSection.classList.remove("hidden");
+        cashSection.classList.add("hidden");
+      } else {
+        upiSection.classList.add("hidden");
+        cashSection.classList.remove("hidden");
+      }
+    };
+
+    // Download / Save QR Code Image to Device
+    window.downloadQrCode = function () {
+      const qrImg = document.getElementById("upi-qr-image");
+      try {
+        const canvas = document.createElement("canvas");
+        const size = 640;
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, size, size);
+        ctx.drawImage(qrImg, 24, 24, size - 48, size - 48);
+
+        const dataUrl = canvas.toDataURL("image/png");
+        const link = document.createElement("a");
+        link.href = dataUrl;
+        link.download = "DSPMU_Picnic_2026_GPay_QR.png";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        showToast("QR Code सेव हो गया! अब GPay/PhonePe गैलरी से स्कैन करें 📲", "success");
+      } catch (err) {
+        const link = document.createElement("a");
+        link.href = qrImg.src;
+        link.download = "DSPMU_Picnic_2026_GPay_QR.jpg";
+        link.target = "_blank";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        showToast("QR Code डाउनलोड शुरू हो गया है!", "success");
+      }
+    };
+
+    // Handle Registration Form Submission
+    window.handleFormSubmit = async function (event) {
+      event.preventDefault();
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const rollNumber = document.getElementById("rollNumber").value.trim().toUpperCase();
+      const whatsappNumber = document.getElementById("whatsappNumber").value.trim();
+      const department = document.getElementById("department").value;
+      const semester = document.getElementById("semester").value;
+      const gender = document.getElementById("gender").value;
+      const emergencyContact = document.getElementById("emergencyContact").value.trim();
+      const paymentMode = document.querySelector('input[name="paymentMode"]:checked')?.value || "Online UPI";
+      const transactionId = document.getElementById("transactionId").value.trim();
+      const organizerName = document.getElementById("organizerName").value.trim();
+
+      if (!fullName || !rollNumber || !whatsappNumber || !department || !semester) {
+        return showToast("कृपया सभी अनिवार्य जानकारी भरें।", "error");
+      }
+
+      if (!/^\d{10}$/.test(whatsappNumber)) {
+        return showToast("कृपया 10 अंकों का सही WhatsApp नंबर दर्ज करें।", "error");
+      }
+
+      if (paymentMode === "Online UPI" && transactionId.length < 6) {
+        return showToast("कृपया सही UPI Transaction ID / UTR Number दर्ज करें।", "error");
+      }
+
+      const submitBtn = document.getElementById("submit-btn");
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `<span>⏳ रजिस्ट्रेशन सेव हो रहा है...</span>`;
+
+      const randomCode = Math.floor(1000 + Math.random() * 9000);
+      const passId = `DSPMU-2026-${randomCode}`;
+
+      const record = {
+        passId,
+        fullName,
+        rollNumber,
+        whatsappNumber,
+        department,
+        semester,
+        gender,
+        emergencyContact: emergencyContact || "-",
+        paymentMode,
+        transactionId: paymentMode === "Online UPI" ? transactionId : (organizerName ? `Cash to: ${organizerName}` : "Cash (Pending Handover)"),
+        amount: 399,
+        status: "Pending",
+        createdAtMs: Date.now(),
+        createdAtText: new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })
+      };
+
+      try {
+        if (db && currentUser) {
+          const colRef = collection(db, "artifacts", appId, "public", "data", "picnic_registrations");
+          await addDoc(colRef, {
+            ...record,
+            createdAt: serverTimestamp()
+          });
+        } else {
+          allRegistrations.unshift({ id: passId, ...record });
+        }
+
+        latestSubmittedPass = record;
+        displayReceiptPass(record);
+        showToast("🎉 रजिस्ट्रेशन सफल! आपका डिजिटल पास तैयार है।", "success");
+      } catch (err) {
+        console.error("Submission error:", err);
+        showToast("रजिस्ट्रेशन सेव करने में त्रुटि हुई, पुनः प्रयास करें।", "error");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = `<span>🎉 रजिस्ट्रेशन सबमिट करें (Submit Registration)</span>`;
+      }
+    };
+
+    // Display Digital Picnic Pass Receipt
+    function displayReceiptPass(record) {
+      document.getElementById("registration-form-card").classList.add("hidden");
+      const receiptCard = document.getElementById("receipt-card");
+      receiptCard.classList.remove("hidden");
+
+      document.getElementById("pass-id-display").textContent = record.passId;
+      document.getElementById("pass-name").textContent = record.fullName;
+      document.getElementById("pass-roll").textContent = record.rollNumber;
+      document.getElementById("pass-dept").textContent = `${record.department} (${record.semester})`;
+      document.getElementById("pass-phone").textContent = record.whatsappNumber;
+      document.getElementById("pass-payment-mode").textContent = record.paymentMode;
+      document.getElementById("pass-txn").textContent = record.transactionId;
+
+      receiptCard.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    // Download Digital Pass as High-Res PNG Image
+    window.downloadDigitalPassImage = function () {
+      if (!latestSubmittedPass) return;
+      const p = latestSubmittedPass;
+
+      const canvas = document.createElement("canvas");
+      canvas.width = 800;
+      canvas.height = 980;
+      const ctx = canvas.getContext("2d");
+
+      // Background
+      ctx.fillStyle = "#f8fafc";
+      ctx.fillRect(0, 0, 800, 980);
+
+      // Header Banner
+      const grad = ctx.createLinearGradient(0, 0, 800, 220);
+      grad.addColorStop(0, "#065f46");
+      grad.addColorStop(1, "#0f766e");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 800, 220);
+
+      ctx.fillStyle = "#fde68a";
+      ctx.font = "bold 20px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("OFFICIAL DIGITAL PICNIC PASS", 400, 62);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "900 34px sans-serif";
+      ctx.fillText("DSPMU COLLEGE PICNIC 2026", 400, 118);
+
+      ctx.fillStyle = "#d1fae5";
+      ctx.font = "bold 22px sans-serif";
+      ctx.fillText("MAIPA RIVER Picnic Spot • 22 December 2026", 400, 166);
+
+      // Pass ID Strip
+      ctx.fillStyle = "#fef3c7";
+      ctx.fillRect(40, 250, 720, 76);
+      ctx.strokeStyle = "#f59e0b";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(40, 250, 720, 76);
+
+      ctx.fillStyle = "#78350f";
+      ctx.font = "bold 22px sans-serif";
+      ctx.textAlign = "left";
+      ctx.fillText("PASS ID:", 70, 296);
+
+      ctx.fillStyle = "#064e3b";
+      ctx.font = "900 28px monospace";
+      ctx.textAlign = "right";
+      ctx.fillText(p.passId, 730, 298);
+
+      // Details Rows
+      const rows = [
+        ["Student Name", p.fullName],
+        ["Roll Number", p.rollNumber],
+        ["Dept & Semester", `${p.department} (${p.semester})`],
+        ["WhatsApp No.", p.whatsappNumber],
+        ["Registration Fee", "₹399"],
+        ["Payment Mode", p.paymentMode],
+        ["UTR / Details", p.transactionId],
+        ["Status", "Pending Verification"]
+      ];
+
+      let y = 385;
+      rows.forEach(([label, val]) => {
+        ctx.fillStyle = "#64748b";
+        ctx.font = "bold 21px sans-serif";
+        ctx.textAlign = "left";
+        ctx.fillText(label, 55, y);
+
+        ctx.fillStyle = "#0f172a";
+        ctx.font = "800 21px sans-serif";
+        ctx.textAlign = "right";
+        ctx.fillText(String(val).slice(0, 32), 745, y);
+
+        ctx.strokeStyle = "#e2e8f0";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(55, y + 22);
+        ctx.lineTo(745, y + 22);
+        ctx.stroke();
+
+        y += 66;
+      });
+
+      // Footer
+      ctx.fillStyle = "#065f46";
+      ctx.font = "bold 20px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("आइए, मिलकर इस पिकनिक को यादगार बनाएँ! ❤️", 400, 935);
+
+      const link = document.createElement("a");
+      link.download = `${p.passId}_DSPMU_Picnic_Pass.png`;
+      link.href = canvas.toDataURL("image/png");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast("Digital Pass गैलरी में सेव हो गया! 🖼️✅", "success");
+    };
+
+    // Share Confirmation Pass on WhatsApp
+    window.sharePassOnWhatsApp = function () {
+      if (!latestSubmittedPass) return;
+      const p = latestSubmittedPass;
+      const msg =
+        `🎉 *DSPMU COLLEGE PICNIC 2026 - REGISTRATION PASS* 🎉\n\n` +
+        `🎫 *Pass ID:* ${p.passId}\n` +
+        `👤 *Name:* ${p.fullName}\n` +
+        `🎓 *Roll No:* ${p.rollNumber}\n` +
+        `📚 *Dept:* ${p.department} (${p.semester})\n` +
+        `📱 *Mobile:* ${p.whatsappNumber}\n` +
+        `💰 *Payment:* ${p.paymentMode} (₹399)\n` +
+        `🧾 *UTR/Info:* ${p.transactionId}\n` +
+        `⏳ *Status:* Pending Organizer Verification\n\n` +
+        `📍 *MAIPA RIVER Picnic Spot* | 📅 *22 Dec 2026*`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
+    };
+
+    // Reset Form for Another Student
+    window.resetForNewRegistration = function () {
+      document.getElementById("picnic-form").reset();
+      togglePaymentFields();
+      document.getElementById("receipt-card").classList.add("hidden");
+      document.getElementById("registration-form-card").classList.remove("hidden");
+      document.getElementById("registration-form-card").scrollIntoView({ behavior: "smooth" });
+    };
+
+    // Organizer Dashboard Modal & PIN Verification
+    window.openPinModal = function () {
+      document.getElementById("admin-pin-input").value = "";
+      document.getElementById("pin-modal").classList.remove("hidden");
+      setTimeout(() => document.getElementById("admin-pin-input").focus(), 100);
+    };
+
+    window.closePinModal = function () {
+      document.getElementById("pin-modal").classList.add("hidden");
+    };
+
+    window.verifyAdminPin = function (event) {
+      event.preventDefault();
+      const entered = document.getElementById("admin-pin-input").value.trim();
+      if (entered === ADMIN_PIN) {
+        closePinModal();
+        document.getElementById("student-view").classList.add("hidden");
+        document.getElementById("admin-view").classList.remove("hidden");
+        document.getElementById("admin-share-url").textContent = window.location.href;
+        updateAdminStats();
+        renderAdminList();
+        showToast("Organizer Dashboard में स्वागत है! ✅", "success");
+      } else {
+        showToast("गलत PIN! कृपया सही Admin PIN (2026) दर्ज करें।", "error");
+      }
+    };
+
+    window.closeAdminDashboard = function () {
+      document.getElementById("admin-view").classList.add("hidden");
+      document.getElementById("student-view").classList.remove("hidden");
+    };
+
+    // Update Admin Summary Statistics
+    function updateAdminStats() {
+      const total = allRegistrations.length;
+      const verified = allRegistrations.filter((r) => r.status === "Verified").length;
+      const pending = total - verified;
+      const collected = verified * 399;
+
+      document.getElementById("stat-total").textContent = total;
+      document.getElementById("stat-verified").textContent = verified;
+      document.getElementById("stat-pending").textContent = pending;
+      document.getElementById("stat-collected").textContent = `₹${collected.toLocaleString("en-IN")}`;
+    }
+
+    // Render Filtered List in Organizer Dashboard
+    window.renderAdminList = function () {
+      const container = document.getElementById("admin-registrations-list");
+      const queryText = (document.getElementById("admin-search")?.value || "").toLowerCase().trim();
+      const modeFilter = document.getElementById("admin-filter-mode")?.value || "ALL";
+      const statusFilter = document.getElementById("admin-filter-status")?.value || "ALL";
+
+      const filtered = allRegistrations.filter((item) => {
+        const matchesQuery =
+          !queryText ||
+          (item.fullName || "").toLowerCase().includes(queryText) ||
+          (item.rollNumber || "").toLowerCase().includes(queryText) ||
+          (item.passId || "").toLowerCase().includes(queryText) ||
+          (item.transactionId || "").toLowerCase().includes(queryText) ||
+          (item.whatsappNumber || "").includes(queryText);
+
+        const matchesMode = modeFilter === "ALL" || item.paymentMode === modeFilter;
+        const matchesStatus = statusFilter === "ALL" || item.status === statusFilter;
+        return matchesQuery && matchesMode && matchesStatus;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-8 bg-slate-50 rounded-2xl border border-dashed border-slate-200">
+            <p class="text-xs sm:text-sm font-bold text-slate-500">कोई रजिस्ट्रेशन रिकॉर्ड नहीं मिला।</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered
+        .map((item) => {
+          const isVerified = item.status === "Verified";
+          return `
+            <div class="p-4 rounded-2xl border ${isVerified ? "border-emerald-200 bg-emerald-50/40" : "border-slate-200 bg-slate-50/60"} space-y-2.5">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-xs font-mono font-extrabold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-md">${escapeHtml(item.passId || "")}</span>
+                    <span class="text-xs font-bold px-2 py-0.5 rounded-full ${isVerified ? "bg-emerald-600 text-white" : "bg-amber-100 text-amber-800"}">
+                      ${isVerified ? "✅ Verified" : "⏳ Pending"}
+                    </span>
+                  </div>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900 mt-1">${escapeHtml(item.fullName || "")}</h4>
+                  <p class="text-xs text-slate-600 font-semibold">
+                    Roll: <strong>${escapeHtml(item.rollNumber || "")}</strong> • ${escapeHtml(item.department || "")} (${escapeHtml(item.semester || "")})
+                  </p>
+                </div>
+                <div class="text-right text-xs">
+                  <div class="font-extrabold text-slate-800">${escapeHtml(item.paymentMode || "")} (₹399)</div>
+                  <div class="font-mono text-[11px] text-slate-600 mt-0.5">${escapeHtml(item.transactionId || "")}</div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200/70">
+                <a href="https://wa.me/91${encodeURIComponent(item.whatsappNumber || "")}" target="_blank"
+                  class="text-xs font-extrabold text-emerald-700 hover:underline flex items-center gap-1">
+                  <span>📞 ${escapeHtml(item.whatsappNumber || "")}</span>
+                </a>
+
+                <div class="flex items-center gap-2">
+                  <button type="button" onclick="toggleVerifyStatus('${item.id}', '${item.status}')"
+                    class="px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${
+                      isVerified
+                        ? "bg-amber-100 hover:bg-amber-200 text-amber-900"
+                        : "bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xs"
+                    }">
+                    ${isVerified ? "↺ Mark Pending" : "✅ Verify Payment"}
+                  </button>
+                  <button type="button" onclick="openDeleteModal('${item.id}', '${escapeHtml(item.fullName || "")}')"
+                    class="px-2.5 py-1.5 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-700 text-xs font-extrabold transition">
+                    🗑️
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+    };
+
+    // Toggle Verified / Pending Payment Status
+    window.toggleVerifyStatus = async function (docId, currentStatus) {
+      const nextStatus = currentStatus === "Verified" ? "Pending" : "Verified";
+      try {
+        if (db && currentUser) {
+          const docRef = doc(db, "artifacts", appId, "public", "data", "picnic_registrations", docId);
+          await updateDoc(docRef, { status: nextStatus });
+        } else {
+          const target = allRegistrations.find((r) => r.id === docId);
+          if (target) target.status = nextStatus;
+          updateAdminStats();
+          renderAdminList();
+        }
+        showToast(nextStatus === "Verified" ? "भुगतान Verified हो गया! ✅" : "स्टेटस Pending किया गया।", "success");
+      } catch (err) {
+        console.error("Update status error:", err);
+        showToast("स्टेटस अपडेट करने में त्रुटि हुई।", "error");
+      }
+    };
+
+    // Delete Registration Modal Handlers
+    window.openDeleteModal = function (docId, studentName) {
+      pendingDeleteId = docId;
+      document.getElementById("delete-modal-text").textContent = `क्या आप वाकई "${studentName}" का रजिस्ट्रेशन हटाना चाहते हैं?`;
+      document.getElementById("delete-modal").classList.remove("hidden");
+      document.getElementById("confirm-delete-btn").onclick = confirmDeleteRecord;
+    };
+
+    window.closeDeleteModal = function () {
+      pendingDeleteId = null;
+      document.getElementById("delete-modal").classList.add("hidden");
+    };
+
+    async function confirmDeleteRecord() {
+      if (!pendingDeleteId) return;
+      const targetId = pendingDeleteId;
+      closeDeleteModal();
+      try {
+        if (db && currentUser) {
+          const docRef = doc(db, "artifacts", appId, "public", "data", "picnic_registrations", targetId);
+          await deleteDoc(docRef);
+        } else {
+          allRegistrations = allRegistrations.filter((r) => r.id !== targetId);
+          updateAdminStats();
+          renderAdminList();
+        }
+        showToast("रजिस्ट्रेशन रिकॉर्ड हटा दिया गया।", "info");
+      } catch (err) {
+        console.error("Delete error:", err);
+        showToast("रिकॉर्ड हटाने में त्रुटि हुई।", "error");
+      }
+    }
+
+    // Admin QR Code Upload & Reset Handlers
+    window.handleAdminQrUpload = function (event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = async function (e) {
+        const base64Img = e.target.result;
+        if (base64Img.length > 850000) {
+          return showToast("फोटो का साइज बहुत बड़ा है (कृपया 800KB से छोटा फोटो चुनें)।", "error");
+        }
+        try {
+          if (db && currentUser) {
+            const docRef = doc(db, "artifacts", appId, "public", "data", "picnic_settings", "qr_config");
+            await setDoc(docRef, { qrImageSrc: base64Img, updatedAt: serverTimestamp() });
+          }
+          activeQrImageSrc = base64Img;
+          applyQrToUI();
+          showToast("नया QR Code सफलतापूर्वक अपडेट हो गया! ✅", "success");
+        } catch (err) {
+          console.error("QR upload error:", err);
+          showToast("QR अपडेट करने में त्रुटि हुई।", "error");
+        }
+      };
+      reader.readAsDataURL(file);
+    };
+
+    window.resetToDefaultGpayQr = async function () {
+      try {
+        if (db && currentUser) {
+          const docRef = doc(db, "artifacts", appId, "public", "data", "picnic_settings", "qr_config");
+          await setDoc(docRef, { qrImageSrc: DEFAULT_GPAY_QR, updatedAt: serverTimestamp() });
+        }
+        activeQrImageSrc = DEFAULT_GPAY_QR;
+        applyQrToUI();
+        showToast("Default Google Pay QR वापस सेट कर दिया गया! ✅", "success");
+      } catch (err) {
+        console.error("QR reset error:", err);
+        showToast("रीसेट करने में त्रुटि हुई।", "error");
+      }
+    };
+
+    // Export All Registrations to CSV (Excel Compatible)
+    window.exportRegistrationsCSV = function () {
+      if (allRegistrations.length === 0) {
+        return showToast("डाउनलोड करने के लिए कोई डेटा उपलब्ध नहीं है।", "info");
+      }
+      const headers = [
+        "Pass ID",
+        "Full Name",
+        "Roll Number",
+        "Department",
+        "Semester",
+        "Gender",
+        "WhatsApp Number",
+        "Emergency Contact",
+        "Payment Mode",
+        "Transaction ID / Details",
+        "Amount (INR)",
+        "Status",
+        "Registered At"
+      ];
+
+      const rows = allRegistrations.map((r) => [
+        r.passId || "",
+        r.fullName || "",
+        r.rollNumber || "",
+        r.department || "",
+        r.semester || "",
+        r.gender || "",
+        r.whatsappNumber || "",
+        r.emergencyContact || "",
+        r.paymentMode || "",
+        r.transactionId || "",
+        r.amount || 399,
+        r.status || "Pending",
+        r.createdAtText || ""
+      ]);
+
+      const csvContent =
+        "\uFEFF" +
+        [headers, ...rows]
+          .map((row) => row.map((cell) => `"${String(cell).replace(/"/g, '""')}"`).join(","))
+          .join("\n");
+
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = `DSPMU_Picnic_2026_Registrations_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast("Excel (CSV) फाइल डाउनलोड हो गई है! 📥✅", "success");
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Initialize Application
+    applyQrToUI();
+    initFirebase();
+  </script>
+</body>
+</html>
